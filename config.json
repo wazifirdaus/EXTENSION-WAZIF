@@ -1,4 +1,4 @@
 {
-  "socket_1_limit_w": 500,
-  "socket_2_limit_w": 500
+  "socket_1_limit_w": 100,
+  "socket_2_limit_w": 100
 }
